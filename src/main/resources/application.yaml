@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: local-agent-mcp-server
+  ai:
+    mcp:
+      server:
+        protocol: STATELESS
